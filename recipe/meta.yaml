@@ -3,7 +3,7 @@
 
 package:
   name: r-mosaic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc601478c3412ad69ac92cb6ee1ced02dcdd5deede3c9b9846129f3dc2cf3420
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
